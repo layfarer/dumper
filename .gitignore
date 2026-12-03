@@ -1,0 +1,232 @@
+# ============================================================
+# OS / SYSTEM
+# ============================================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.VolumeIcon.icns
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+
+# ============================================================
+# ENVIRONMENT / SECRETS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+
+*.local
+*.secret
+secrets/
+credentials/
+
+# Private keys / certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+
+# ============================================================
+# NODE.JS / JAVASCRIPT / TYPESCRIPT
+# ============================================================
+
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+
+.next/
+.nuxt/
+.svelte-kit/
+.astro/
+.turbo/
+.parcel-cache/
+.vite/
+
+coverage/
+.nyc_output/
+
+
+# ============================================================
+# RUST
+# ============================================================
+
+target/
+
+# Cargo generated files
+# Keep Cargo.lock tracked.
+
+
+# ============================================================
+# JAVA / KOTLIN / GRADLE / MAVEN
+# ============================================================
+
+.gradle/
+build/
+out/
+target/
+
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper should remain tracked.
+# Keep gradle/wrapper/ and gradlew tracked.
+
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.tox/
+.nox/
+
+.coverage
+.coverage.*
+htmlcov/
+
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# ============================================================
+# GO
+# ============================================================
+
+vendor/
+
+# Go binaries
+*.exe
+*.test
+*.out
+
+
+# ============================================================
+# C / C++ / CMAKE
+# ============================================================
+
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Testing/
+
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# ============================================================
+# SWIFT / APPLE DEVELOPMENT
+# ============================================================
+
+.build/
+DerivedData/
+.swiftpm/
+Packages/
+
+
+# ============================================================
+# GENERAL BUILD OUTPUTS
+# ============================================================
+
+dist/
+tmp/
+temp/
+.cache/
+.cache-loader/
+
+*.log
+logs/
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Generated reports
+reports/
+artifacts/
+
+
+# ============================================================
+# IDE / EDITORS
+# ============================================================
+
+.idea/
+*.iml
+
+# VS Code: keep shared project settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Vim / Neovim
+*.swp
+*.swo
+Session.vim
+
+# Emacs
+*~
+\#*\#
+
+
+# ============================================================
+# DOCKER / LOCAL DEVELOPMENT
+# ============================================================
+
+.docker/
+docker-data/
+*.pid
+*.sock
+
+
+# ============================================================
+# MISCELLANEOUS
+# ============================================================
+
+.DS_Store?
+Icon?
+.nfs*
