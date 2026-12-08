@@ -59,7 +59,7 @@ def main():
     )
     compare(
         "add: millions of FFI call",
-        lambda: chatty(add, limit),
+        lambda: chatty(add, times),
         lambda: chatty(fastmath.add, times),
     )
 
