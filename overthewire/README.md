@@ -1,1 +1,1 @@
-My walkthrough to **OverTheWire Wargames** (WIP)
+My walkthrough to **OverTheWire Wargames**
