@@ -1,52 +1,53 @@
 \<level\>@bandit.labs.overthewire.org -p 2220
 
-# lv0
+## lv0
 bandit0
 
-# lv0 -> lv1
+## lv0 -> lv1
 
-# lv1 -> lv2
+## lv1 -> lv2
 cat ./-
 
-# lv2 -> lv3
+## lv2 -> lv3
 cat ./"--space in filename--"
 
-# lv3 -> lv4
+## lv3 -> lv4
 ls -a
 
-# lv4 -> lv5
+## lv4 -> lv5
 file ./*
 
-# lv5 -> lv6
+## lv5 -> lv6
 du: measure in block
 
+```
 find . -type f -size 1033c ! -executable
-
                          ^-- c suffix: byte. Without c: block (512 byte/block)
+```
 
 find . -type f -size 1033c ! -executable -exec file {} +
 
 `find` calls `file` on each result. `{}` is the place holder, `+` to batch file together
 
-# lv6 -> lv7
+## lv6 -> lv7
 find . -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
 
-# lv7 -> lv8
+## lv7 -> lv8
 grep millionth data.txt
 
-# lv8 -> lv9
+## lv8 -> lv9
 sort data.txt | uniq -u
 
-# lv9 -> lv10
+## lv9 -> lv10
 strings data.txt | grep '==='
 
-# lv10 -> lv11
+## lv10 -> lv11
 base64 -d data.txt
 
-# lv11 -> lv12
+## lv11 -> lv12
 cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
 
-# lv12 -> lv13
+## lv12 -> lv13
 file data2.txt (use `file` throughout to see what tools to use)
 
 ```
@@ -60,37 +61,37 @@ tar -xf data2.tar
 ...
 ```
 
-# lv13 -> lv14
+## lv13 -> lv14
 scp -P 2220 bandit13@bandit:/home/bandit13/sshkey.private .
 
 chmod 600 sshkey.private
 
 ssh -i sshkey.private bandit14@bandit -p 2220
 
-# lv14 -> lv15
+## lv14 -> lv15
 echo <previous pass> | nc localhost 30000
 
-# lv15 -> lv16
+## lv15 -> lv16
 echo <previous pass> | ncat --ssl localhost 30001
 
-# lv16 -> lv17
+## lv16 -> lv17
 echo <previous pass> | ncat --ssl localhost 31790
 
-# lv17 -> lv18
+## lv17 -> lv18
 diff passwords.old passwords.new
 
-# lv18 -> lv19
+## lv18 -> lv19
 ssh bandit18@bandit -p 2220 'cat readme'
 
-# lv19 -> lv20
+## lv19 -> lv20
 ./bandit20-do cat /etc/bandit_pass/bandit20
 
-# lv20 -> lv21
+## lv20 -> lv21
 ssh session 1: echo <previous-pass> | nc -l <random-port>
 
 ssh session 2: ./suconnect <same-random-port>
 
-# lv21 -> lv22
+## lv21 -> lv22
 ```
 cd /etc/cron.d
 ls -l
@@ -98,13 +99,13 @@ cat cronjob_bandit22
 cat /usr/bin/cronjob_bandit22.sh
 ```
 
-# lv22 -> lv23
+## lv22 -> lv23
 Same but above: but script run as uid of owner
 
-# lv23 -> lv24
+## lv23 -> lv24
 ```
 cat > /tmp/3372.sh << 'EOF'
-#!/bin/bash
+##!/bin/bash
 cat /etc/bandit_pass/bandit24 > /tmp/3372.txt
 chmod 644 /tmp/3372.txt
 EOF
@@ -116,7 +117,7 @@ cp /tmp/3372.sh /var/spool/bandit24/foo/3372.sh
 cat /tmp/3372.txt
 ```
 
-# lv24 -> lv25
+## lv24 -> lv25
 use below python for multi threading bruteforce:
 
 ```
@@ -191,7 +192,7 @@ if __name__ == "__main__":
     main()
 ```
 
-# lv25 -> lv26
+## lv25 -> lv26
 OMG this is nuts
 
 Problem:
@@ -204,23 +205,23 @@ Workaround:
 - :set shell=/bin/bash
 - :shell
 
-# lv26 -> lv27
+## lv26 -> lv27
 cat /etc/bandit_pass/bandit27
 
-# lv27 -> lv28
+## lv27 -> lv28
 git clone and add `port`
 
-# lv28 -> lv29
+## lv28 -> lv29
 check git log and restore/revert
 
-# lv29 -> lv30
+## lv29 -> lv30
 git logs + git diff
 
-# lv30 -> lv31
+## lv30 -> lv31
 Whathehellbro: git tag
 
-# lv31 -> lv32
+## lv31 -> lv32
 usual git push
 
-# lv32 -> lv33
+## lv32 -> lv33
 $0 -> bash
